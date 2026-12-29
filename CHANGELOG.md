@@ -4,6 +4,21 @@ All notable changes to this project are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [v0.11.4] - 2026-12-28 — Security Dependency Batch
+
+### Security
+
+- Resolve open Dependabot alerts via `npm audit fix` (#306), lockfile only
+- proxy-addr 2.0.7 → 2.0.8 and cross-spawn 7.1.0 → 7.1.2 (critical)
+- body-parser 2.3.0 → 2.4.0, ws 8.21.1 → 8.23.4, undici 6.28.0 → 6.29.2
+- Transitive updates: js-yaml, fast-uri, ip-address, qs, moment, semver, minimatch, brace-expansion, browserslist, es-toolkit
+
+### Notes
+
+- tar stays at 7.5.24 (high, install-time only): pinned by sqlite3 `^7.5.10`, fix requires tar 8
+- uuid (moderate) stays: pulled by sequelize 6, the only automatic fix is a breaking downgrade
+- ESLint 8→10 (#295) still deferred — blocked by ESM migration (#192)
+
 ## [v0.11.3] - 2026-08-31 — Dependency Maintenance
 
 ### Changed
